@@ -172,6 +172,17 @@ document.addEventListener("DOMContentLoaded", async () => {
 
 
         // ----------------------------------------------
+        // BOEKEN
+        // ----------------------------------------------
+
+        navigationHTML += `
+            <a href="/boeken" class="navigation-dropdown-button">
+                &#128366; Boeken
+            </a>
+        `;
+
+
+        // ----------------------------------------------
         // 2014
         // ----------------------------------------------
 
@@ -690,7 +701,9 @@ document.addEventListener("DOMContentLoaded", async () => {
     // TOOLTIP INITIALISEREN
     // ==================================================
 
-    initializeLootTable();
+    if (typeof initializeLootTable === "function") {
+        initializeLootTable();
+    }
 
 
     // ==================================================

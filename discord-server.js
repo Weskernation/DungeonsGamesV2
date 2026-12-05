@@ -2367,6 +2367,24 @@ return toonPagina(
 });
 
 // ==================================================
+// BOEKENOVERZICHT
+// ==================================================
+
+app.get('/boeken', async (req, res) => {
+
+    res.set('Cache-Control', 'no-store');
+
+    console.log("Boekenoverzicht bezocht");
+
+    return toonPagina(
+        req,
+        res,
+        '/src/pages/boeken.html'
+    );
+
+});
+
+// ==================================================
 // 2014 CONTENT
 // ==================================================
 

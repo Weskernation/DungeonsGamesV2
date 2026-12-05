@@ -53,7 +53,7 @@ const SITE_CONFIG = {
 
             playerRules: false,
             characterCreation: false,
-            progression: true,
+            progression: false,
             gmRules: false
 
         }

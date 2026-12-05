@@ -1,0 +1,257 @@
+
+/* ==================================================
+   DUNGEONS & GAMES - BOEKENOVERZICHT
+   ================================================== */
+
+
+/* ==================================================
+   BASIS
+================================================== */
+
+html {
+    scroll-behavior: smooth;
+}
+
+body.books-page {
+    margin: 0;
+    min-height: 100vh;
+
+    font-family: Arial, Helvetica, sans-serif;
+
+    background:
+        linear-gradient(
+            rgba(15, 15, 15, 0.82),
+            rgba(15, 15, 15, 0.92)
+        ),
+        url("/images/frequent-freewheelers_banner.webp");
+
+    background-repeat: no-repeat;
+    background-position: center top;
+    background-size: cover;
+    background-attachment: fixed;
+
+    color: #f2f2f2;
+}
+
+.books-page *,
+.books-page *::before,
+.books-page *::after {
+    box-sizing: border-box;
+}
+
+
+/* ==================================================
+   PAGINAKOP
+================================================== */
+
+.books-page {
+    padding: 0 0 20px;
+}
+
+.books-page .page-header {
+    width: 90%;
+    margin: 0 auto 30px;
+
+    padding: clamp(20px, 3vw, 35px);
+
+    text-align: center;
+
+    background: rgba(20, 20, 20, 0.75);
+
+    border: 1px solid rgba(255, 215, 0, 0.25);
+    border-radius: 14px;
+
+    box-shadow:
+        0 6px 24px rgba(0, 0, 0, 0.35);
+}
+
+.books-page .page-header h1 {
+    margin: 0;
+
+    color: #ffd700;
+
+    font-size: clamp(2rem, 4vw, 3rem);
+
+    text-shadow:
+        0 3px 10px rgba(0, 0, 0, 0.8);
+}
+
+.books-page .page-header p {
+    margin: 12px auto 0;
+
+    color: #dddddd;
+
+    line-height: 1.6;
+}
+
+
+/* ==================================================
+   EDITIEPANELEN
+================================================== */
+
+.books-edition {
+    width: 90%;
+
+    margin: 0 auto 40px;
+
+    padding: clamp(18px, 3vw, 35px);
+
+    background: rgba(25, 25, 25, 0.86);
+
+    border: 1px solid rgba(255, 215, 0, 0.22);
+    border-radius: 14px;
+
+    box-shadow:
+        0 6px 24px rgba(0, 0, 0, 0.35);
+}
+
+.books-edition h2 {
+    margin: 0 0 22px;
+
+    padding-bottom: 12px;
+
+    color: #ffd700;
+
+    font-size: clamp(1.4rem, 3vw, 2rem);
+
+    border-bottom: 1px solid rgba(255, 215, 0, 0.3);
+}
+
+
+/* ==================================================
+   BOEKENTEGEL-GRID
+================================================== */
+
+.books-grid {
+    display: grid;
+
+    grid-template-columns: repeat(
+        auto-fill,
+        minmax(clamp(90px, 12vw, 180px), 1fr)
+    );
+
+    gap: clamp(8px, 1.5vw, 16px);
+
+    align-items: stretch;
+}
+
+
+/* ==================================================
+   INDIVIDUELE BOEKTEGEL
+================================================== */
+
+.book-card {
+    width: 100%;
+    min-width: 0;
+
+    padding: clamp(6px, 1.2vw, 14px);
+
+    text-align: center;
+
+    background:
+        linear-gradient(
+            145deg,
+            rgba(55, 40, 25, 0.92),
+            rgba(25, 25, 25, 0.96)
+        );
+
+    border: 1px solid rgba(255, 215, 0, 0.25);
+    border-radius: 10px;
+
+    box-shadow:
+        0 5px 16px rgba(0, 0, 0, 0.35);
+
+    overflow: hidden;
+
+    transition:
+        transform 0.2s ease,
+        border-color 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+.book-card:hover {
+    transform: translateY(-4px);
+
+    border-color: rgba(255, 215, 0, 0.7);
+
+    box-shadow:
+        0 10px 24px rgba(0, 0, 0, 0.5);
+}
+
+
+/* ==================================================
+   BOEKAFBEELDINGEN
+================================================== */
+
+.book-card img {
+    display: block;
+
+    width: 100%;
+    max-width: 180px;
+
+    height: auto;
+
+    margin: 0 auto;
+
+    aspect-ratio: 2 / 3;
+
+    object-fit: contain;
+
+    border-radius: 6px;
+
+    box-shadow:
+        0 4px 12px rgba(0, 0, 0, 0.5);
+}
+
+
+/* ==================================================
+   BOEKSTATUS
+================================================== */
+
+/* Boeken die je niet bezit */
+
+.book-card.not-owned img {
+    filter: grayscale(100%);
+    opacity: 0.7;
+}
+
+/* Boeken die je wel bezit */
+
+.book-card.owned {
+    border-color: rgba(255, 215, 0, 0.55);
+}
+
+.book-card.owned img {
+    filter: grayscale(0%);
+    opacity: 1;
+}
+
+
+/* ==================================================
+   BOEKTITELS
+================================================== */
+
+.book-card h3 {
+    margin: 10px 0 6px;
+
+    color: #ffd700;
+
+    font-size: clamp(12px, 1.1vw, 15px);
+
+    line-height: 1.3;
+}
+
+
+/* ==================================================
+   BOEKBESCHRIJVINGEN
+================================================== */
+
+.book-card p {
+    margin: 0;
+
+    color: #dddddd;
+
+    font-size: clamp(10px, 0.9vw, 13px);
+
+    line-height: 1.4;
+}
