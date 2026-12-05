@@ -20,8 +20,8 @@ body.books-page {
 
     background:
         linear-gradient(
-            rgba(15, 15, 15, 0.82),
-            rgba(15, 15, 15, 0.92)
+            rgba(15, 15, 15, 0.90),
+            rgba(15, 15, 15, 0.99)
         ),
         url("/images/frequent-freewheelers_banner.webp");
 
